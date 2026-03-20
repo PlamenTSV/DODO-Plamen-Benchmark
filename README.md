@@ -32,6 +32,7 @@ See [coverage-matrix.md](coverage-matrix.md) for the detailed comparison.
 |------|-------------|
 | [coverage-matrix.md](coverage-matrix.md) | Finding-by-finding comparison with evidence |
 | [ground-truth.md](ground-truth.md) | The 17 human-judged findings from Sherlock |
+| [PROCESS_LOG.md](PROCESS_LOG.md) | Step-by-step narrative of what the pipeline did and why |
 | [AUDIT_REPORT.md](AUDIT_REPORT.md) | Full audit report (52 findings) |
 | `scratchpad/` | Raw analysis artifacts (63 files — for deep verification) |
 | `tests/` | Foundry PoC and fuzz tests (78 tests, all passing) |
